@@ -6,6 +6,10 @@
   "name": "radio-stations",
   "peerquet": 1,
   "seq": 1798591051,
+  "template": {
+    "commit": "3ff189a9f31db8ee43e37ba01abc6670001030c4",
+    "repo": "https://github.com/MatrixManAtYrService/part-time-library-radio"
+  },
   "trackers": [
     "tracker"
   ]

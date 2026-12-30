@@ -1,0 +1,12 @@
+{
+  "bases": [
+    "data/"
+  ],
+  "id": "9ce1e51eec36f02896e6d62bff3f6beaf578daf689a786b19455b8e247b4abbe",
+  "name": "radio-stations",
+  "peerquet": 1,
+  "seq": 1798591051,
+  "trackers": [
+    "tracker"
+  ]
+}

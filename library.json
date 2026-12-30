@@ -1,0 +1,27 @@
+{
+  "ptl": 1,
+  "title": "Radio stations (from radio-browser.info)",
+  "key": "stationuuid",
+  "columns": [
+    { "name": "name", "search": 3, "edit": true },
+    { "name": "tags", "search": 2, "edit": true },
+    { "name": "country", "search": 1, "edit": true },
+    { "name": "language", "search": 1, "edit": true },
+    { "name": "url_stream", "edit": true },
+    { "name": "url_homepage", "edit": true },
+    { "name": "url_favicon" },
+    { "name": "icon" },
+    { "name": "state" },
+    { "name": "geo_lat" },
+    { "name": "geo_long" },
+    { "name": "note", "search": 1, "edit": true }
+  ],
+  "view": [
+    { "module": "title", "column": "name", "icon": "icon", "icon_from": "url_favicon" },
+    { "module": "audio", "column": "url_stream" },
+    { "module": "tags", "column": "tags" },
+    { "module": "text", "columns": ["country", "state", "language"] },
+    { "module": "link", "column": "url_homepage", "label": "Homepage" },
+    { "module": "text", "column": "note" }
+  ]
+}
